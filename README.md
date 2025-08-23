@@ -1,4 +1,3 @@
-# novakey-privacy-policy
 # Privacy Policy for NovaKey
 Last updated: August 21, 2025
 
