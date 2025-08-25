@@ -26,4 +26,4 @@ We may update this Privacy Policy from time to time. If we make significant chan
 
 ## Contact
 If you have any questions about this Privacy Policy, you can contact us at:
-Email: gunishsharma20@gmail.com
+Email: business@gunisharma.com
